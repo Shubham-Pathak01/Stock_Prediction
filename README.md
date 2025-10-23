@@ -91,20 +91,9 @@ plt.show()
 I’m **Shubham Pathak**, a **Computer Science student** with hands-on experience in **Python, Machine Learning, and Data Analytics**.  
 I built this project to explore the intersection of **AI and finance**, applying ML techniques to real-world stock prediction.
 
----
 
-## 📬 Contact
-📧 **Email:** shubham.pathak@example.com  
-💼 **LinkedIn:** [linkedin.com/in/shubhampathak](#)  
-🐙 **GitHub:** [github.com/shubhampathak](#)
-
----
-
-## 🎯 Recruiter Note
 This project demonstrates:
 - End-to-end ML workflow (EDA → Model → Evaluation → Visualization)  
 - Solid Python and Data Science fundamentals  
 - The ability to build and present a **production-like data project**  
 
-If you're looking for a **motivated, technically skilled, and analytical candidate** for a data or AI-focused role —  
-**I’d love to bring these skills to your team!**
